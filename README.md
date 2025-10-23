@@ -1,1 +1,1 @@
-# minicursoIC
+# Minicurso
